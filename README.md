@@ -1,5 +1,4 @@
-```markdown
-# 🖐️ Real-Time Moroccan Sign Language (LSM) Recognition
+#  Real-Time Moroccan Sign Language (LSM) Recognition
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.0-orange?style=for-the-badge)
@@ -14,7 +13,7 @@ This project aims to break communication barriers for the deaf community in Moro
 ## 🎥 Démo
 
 <!-- If you add a demo.gif file later, uncomment the line below -->
-<!-- ![App Demo](demo.gif) -->
+![App Demo](demo.gif) 
 
 The application works in real-time via webcam or through video upload.
 
@@ -30,7 +29,7 @@ The application works in real-time via webcam or through video upload.
 ## 🚀 Features
 
 *   **Real-time Detection**: Uses the webcam directly through the browser.
-*   **High Accuracy**: Bidirectional LSTM model with **87.5%** accuracy.
+*   **High Accuracy**: Bidirectional LSTM model with **90.5%** accuracy.
 *   **Lightweight & Fast**: Runs on CPU thanks to landmark extraction (no GPU required).
 *   **Technical Vocabulary**: Recognition of `Mouse`, `Keyboard`, `Computer`, `Hard_Drive`.
 
@@ -50,7 +49,7 @@ The application works in real-time via webcam or through video upload.
 
 | Metric | Value |
 | :--- | :--- |
-| **Validation Accuracy** | 87.5% |
+| **Validation Accuracy** | 90.5% |
 | **Dataset Size** | 200 Videos (4 Classes) |
 | **Inference Time** | < 100ms (Real-time) |
 
@@ -93,7 +92,7 @@ To run the project locally, follow these steps:
 ├── gesture_model1.keras   # Modèle entraîné (LSTM)
 ├── requirements.txt       # Dépendances Python
 ├── README.md              # Documentation
-└── Untitled5.pdf          # Détails du notebook d'entraînement
+└── Untitled5.ipynb          # Détails du notebook d'entraînement
 ```
 
 ---
@@ -108,4 +107,3 @@ To run the project locally, follow these steps:
 ## 📄 Licence
 
 This project is licensed under the MIT License - see the LICENSE file for details.
-```
