@@ -79,7 +79,7 @@ To run the project locally, follow these steps:
 
 4. **Launch the Streamlit application**
    ```bash
-   streamlit run houcht.py
+   streamlit run app.py
    ```
    *(Note: Le modèle `gesture_model1.keras` est déjà inclus dans le dépôt).*
 
