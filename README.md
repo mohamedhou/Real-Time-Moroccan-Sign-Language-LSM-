@@ -13,7 +13,7 @@ This project aims to break communication barriers for the deaf community in Moro
 ## 🎥 Démo
 
 <!-- If you add a demo.gif file later, uncomment the line below -->
-<!-- ![App Demo](demo.gif) -->
+![App Demo](demo.gif) 
 
 The application works in real-time via webcam or through video upload.
 
@@ -92,7 +92,7 @@ To run the project locally, follow these steps:
 ├── gesture_model1.keras   # Modèle entraîné (LSTM)
 ├── requirements.txt       # Dépendances Python
 ├── README.md              # Documentation
-└── Untitled5.pdf          # Détails du notebook d'entraînement
+└── Untitled5.ipynb          # Détails du notebook d'entraînement
 ```
 
 ---
