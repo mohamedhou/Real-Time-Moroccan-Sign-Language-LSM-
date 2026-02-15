@@ -29,7 +29,7 @@ The application works in real-time via webcam or through video upload.
 ## 🚀 Features
 
 *   **Real-time Detection**: Uses the webcam directly through the browser.
-*   **High Accuracy**: Bidirectional LSTM model with **87.5%** accuracy.
+*   **High Accuracy**: Bidirectional LSTM model with **90.5%** accuracy.
 *   **Lightweight & Fast**: Runs on CPU thanks to landmark extraction (no GPU required).
 *   **Technical Vocabulary**: Recognition of `Mouse`, `Keyboard`, `Computer`, `Hard_Drive`.
 
@@ -49,7 +49,7 @@ The application works in real-time via webcam or through video upload.
 
 | Metric | Value |
 | :--- | :--- |
-| **Validation Accuracy** | 87.5% |
+| **Validation Accuracy** | 90.5% |
 | **Dataset Size** | 200 Videos (4 Classes) |
 | **Inference Time** | < 100ms (Real-time) |
 
