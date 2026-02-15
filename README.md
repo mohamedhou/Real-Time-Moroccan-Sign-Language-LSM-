@@ -92,7 +92,7 @@ To run the project locally, follow these steps:
 ├── gesture_model1.keras   # Modèle entraîné (LSTM)
 ├── requirements.txt       # Dépendances Python
 ├── README.md              # Documentation
-└── Untitled5.ipynb          # Détails du notebook d'entraînement
+└── AI_Project.ipynb          # Détails du notebook d'entraînement
 ```
 
 ---
