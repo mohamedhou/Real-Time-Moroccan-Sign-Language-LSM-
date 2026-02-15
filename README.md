@@ -1,5 +1,4 @@
-```markdown
-# 🖐️ Real-Time Moroccan Sign Language (LSM) Recognition
+#  Real-Time Moroccan Sign Language (LSM) Recognition
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.0-orange?style=for-the-badge)
@@ -108,4 +107,3 @@ To run the project locally, follow these steps:
 ## 📄 Licence
 
 This project is licensed under the MIT License - see the LICENSE file for details.
-```
