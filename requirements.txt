@@ -1,0 +1,11 @@
+streamlit
+opencv-python
+mediapipe
+tensorflow
+numpy
+scikit-learn
+pyngrok
+altair
+streamlit-webrtc
+av
+pandas
